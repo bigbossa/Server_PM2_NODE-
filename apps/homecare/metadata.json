@@ -1,0 +1,5 @@
+{
+  "name": "HomeCare Assistant",
+  "description": "A smart home maintenance tracker that schedules cleaning for ACs and water filters, integrated with Gemini AI for maintenance tips.",
+  "requestFramePermissions": []
+}

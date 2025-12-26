@@ -1,0 +1,5 @@
+{
+  "name": "Pile Eccentricity Plotter",
+  "description": "An interactive tool to plot eccentricity values on a specific pile interaction diagram.",
+  "requestFramePermissions": []
+}
